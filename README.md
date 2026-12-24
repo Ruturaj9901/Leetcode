@@ -13,6 +13,7 @@
 | [0088-merge-sorted-array](https://github.com/Ruturaj9901/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ruturaj9901/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ruturaj9901/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Ruturaj9901/Leetcode/tree/master/0169-majority-element) |
 | [1480-running-sum-of-1d-array](https://github.com/Ruturaj9901/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ruturaj9901/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
@@ -48,6 +49,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Ruturaj9901/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/Ruturaj9901/Leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [0169-majority-element](https://github.com/Ruturaj9901/Leetcode/tree/master/0169-majority-element) |
 ## String
 |  |
 | ------- |
@@ -112,6 +114,7 @@
 | [0141-linked-list-cycle](https://github.com/Ruturaj9901/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ruturaj9901/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Ruturaj9901/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/Ruturaj9901/Leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Ruturaj9901/Leetcode/tree/master/0202-happy-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -176,6 +179,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Ruturaj9901/Leetcode/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/Ruturaj9901/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Ruturaj9901/Leetcode/tree/master/0169-majority-element) |
 ## Tree
 |  |
 | ------- |
@@ -221,4 +225,12 @@
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/Ruturaj9901/Leetcode/tree/master/0365-water-and-jug-problem) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ruturaj9901/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ruturaj9901/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
