@@ -14,6 +14,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ruturaj9901/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ruturaj9901/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Ruturaj9901/Leetcode/tree/master/0169-majority-element) |
+| [0324-wiggle-sort-ii](https://github.com/Ruturaj9901/Leetcode/tree/master/0324-wiggle-sort-ii) |
 | [1480-running-sum-of-1d-array](https://github.com/Ruturaj9901/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ruturaj9901/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
@@ -50,6 +51,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Ruturaj9901/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/Ruturaj9901/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0169-majority-element](https://github.com/Ruturaj9901/Leetcode/tree/master/0169-majority-element) |
+| [0324-wiggle-sort-ii](https://github.com/Ruturaj9901/Leetcode/tree/master/0324-wiggle-sort-ii) |
 ## String
 |  |
 | ------- |
@@ -180,6 +182,7 @@
 | [0015-3sum](https://github.com/Ruturaj9901/Leetcode/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/Ruturaj9901/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Ruturaj9901/Leetcode/tree/master/0169-majority-element) |
+| [0324-wiggle-sort-ii](https://github.com/Ruturaj9901/Leetcode/tree/master/0324-wiggle-sort-ii) |
 ## Tree
 |  |
 | ------- |
@@ -233,4 +236,12 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ruturaj9901/Leetcode/tree/master/0169-majority-element) |
+## Greedy
+|  |
+| ------- |
+| [0324-wiggle-sort-ii](https://github.com/Ruturaj9901/Leetcode/tree/master/0324-wiggle-sort-ii) |
+## Quickselect
+|  |
+| ------- |
+| [0324-wiggle-sort-ii](https://github.com/Ruturaj9901/Leetcode/tree/master/0324-wiggle-sort-ii) |
 <!---LeetCode Topics End-->
