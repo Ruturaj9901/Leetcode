@@ -16,6 +16,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ruturaj9901/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Ruturaj9901/Leetcode/tree/master/0169-majority-element) |
 | [0324-wiggle-sort-ii](https://github.com/Ruturaj9901/Leetcode/tree/master/0324-wiggle-sort-ii) |
+| [0867-transpose-matrix](https://github.com/Ruturaj9901/Leetcode/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Ruturaj9901/Leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/Ruturaj9901/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1572-matrix-diagonal-sum](https://github.com/Ruturaj9901/Leetcode/tree/master/1572-matrix-diagonal-sum) |
@@ -176,6 +177,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Ruturaj9901/Leetcode/tree/master/0067-add-binary) |
+| [0867-transpose-matrix](https://github.com/Ruturaj9901/Leetcode/tree/master/0867-transpose-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ruturaj9901/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Sliding Window
 |  |
@@ -252,6 +254,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/Ruturaj9901/Leetcode/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Ruturaj9901/Leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Ruturaj9901/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
